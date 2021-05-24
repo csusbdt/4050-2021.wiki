@@ -28,31 +28,21 @@ Include a link to your remote repository in your next progress report.
 1) _API._ Create a Web page that uses `fetch` to retrieve information in JSON format from a public API and displays it to the user.  The [Sunset and sunrise times API](https://sunrise-sunset.org/api) is an example of a public API, but there are many others. Place your code in a file named `api_test.html`. Add your file to your remote GitHub repository and include a link to it in your next progress report.
 1) _R and D_ For this course you define your own research and development project.
 You can change your focus along the way so if you don't know exactly what you want to do at the beginning of the course it's not a problem.
-Software development is a creative process.
+Software development is a creative process. Send progress reports to dturner@csusb.edu. In each email, include links to anything I can access over the internet, such as a source code repository or web site.
 
-| Assignment                | Points                           | Deadline             |
-|---------------------------|:--------------------------------:|----------------------|
-| Git                       | 12                               | last progress report |
-| JSON                      | 12                               | last progress report |
-| API                       | 12                               | last progress report |
-| Progress reports 1 - 8    | 8 pts each for a total of 64 pts | given below          |
-
-## Progress Reports
-
-* Send progress reports to dturner@csusb.edu.
-* Report completion of each core assignment in a progress report.
-* In each email, include links to anything I can access over the internet, such as a source code repository or web site.
-
-| Email subject heading |  Deadline  | Points |
-|-----------------------|------------|:------:|
-| Progress Report 1     |   Feb 4    |   8    |
-| Progress Report 2     |   Feb 18   |   8    |
-| Progress Report 3     |   Mar 4    |   8    |
-| Progress Report 4     |   Mar 18   |   8    |
-| Progress Report 5     |   Apr 1    |   8    |
-| Progress Report 6     |   Apr 15   |   8    |
-| Progress Report 7     |   Apr 29   |   8    |
-| Progress Report 8     |   May 13   |   8    |
+| Assignment                | Points | Deadline             |
+|---------------------------|:------:|----------------------|
+| Git                       | 12     | last progress report |
+| JSON                      | 12     | last progress report |
+| API                       | 12     | last progress report |
+| Progress Report 1         |  8     |   Feb 4    |
+| Progress Report 2         |  8     |   Feb 18   |
+| Progress Report 3         |  8     |   Mar 4    |
+| Progress Report 4         |  8     |   Mar 18   |
+| Progress Report 5         |  8     |   Apr 1    |
+| Progress Report 6         |  8     |   Apr 15   |
+| Progress Report 7         |  8     |   Apr 29   |
+| Progress Report 8         |  8     |   May 13   |
 
 ## Course Grade Calculation
 

@@ -24,7 +24,7 @@ I will also provide guidance through Discord and lecture videos.
 but if you make it private, then add me as a collaborator (my GitHub id is _csusbdt_).
 Create a Web page with any content you like. Place your code in a file named `index.html` and add it to your remote repository.
 Include a link to your remote repository in your next progress report.
-1) _JSON._ Create a Web page with a script element that illustrates the use of the predefined javascript functions `JSON.parse` and `JSON.stringify`.  put the code in a file named `json_test.html`.  Add your file to your remote GitHub repository and include a link to it in your next progress report.
+1) _JSON._ Create a Web page with a script element that illustrates the use of the predefined javascript functions `JSON.parse` and `JSON.stringify`.  Put the code in a file named `json_test.html`.  Add your file to your remote GitHub repository and include a link to it in your next progress report.
 1) _API._ Create a Web page that uses `fetch` to retrieve information in JSON format from a public API and displays it to the user.  The [Sunset and sunrise times API](https://sunrise-sunset.org/api) is an example of a public API, but there are many others. Place your code in a file named `api_test.html`. Add your file to your remote GitHub repository and include a link to it in your next progress report.
 1) _R-and-D_ For this course you define your own research and development project.
 You can change your focus along the way so if you don't know exactly what you want to do at the beginning of the course it's not a problem.

@@ -14,8 +14,8 @@ Office hours        : Direct message me over Discord or send me an email if you 
 ## Course Format
 
 The instructional methodology for this class is project-based learning.
-Based on personal interest and prior knowledge levels of learning, students define their own learning goals and
-project activities with the exception of 3 core assignments.
+Based on personal interest and prior knowledge levels of Web application development,
+students define their own learning goals and project activities with the exception of 3 core assignments.
 I developed 3 core assignments that I believe express critically important knowledge for web application developers
 and serve as starting points for learning Javascript, which is also critically important in my opinion.
 

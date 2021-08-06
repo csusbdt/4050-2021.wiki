@@ -11,9 +11,22 @@ Office hours        : Direct message me over Discord or send me an email if you 
 * Learn Web application development.
 * Improve research and programming skills.
 
-## Discord
+## Course Format
 
-I will regularly make myself available on Discord to answer questions.
+The instructional methodology for this class is project-based learning.
+Based on personal interest and prior knowledge levels of learning, students define their own learning goals and
+project activities with the exception of 3 core assignments.
+I developed 3 core assignments that I believe express critically important knowledge for web application developers
+and serve as starting points for learning Javascript, which is also critically important in my opinion.
+
+I will share my knowledge and opinions through a sequence of lectures that I am adding to [this Youtube playlist](https://www.youtube.com/playlist?list=PLYS0ztnugyVmKuFSxHVuNaxCbIVyM3DRE). Viewing of lectures is optional.
+
+All work for this course can be done remotely.
+The assigned room on campus for this course is for optional group work and collaboration with other students.
+All required activities for this course are defined right here in this syllabus.
+However, I am using Discord for public class-level interactions and also private messaging.
+I will regularly make myself available on Discord to answer questions
+and provide assistance or guidance when you need it.
 
 ## Assignments
 

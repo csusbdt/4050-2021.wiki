@@ -26,7 +26,7 @@ The assigned room on campus for this course is for optional group work and colla
 All required activities for this course are defined right here in this syllabus.
 However, I am using Discord for public class-level interactions and also private messaging.
 I will regularly make myself available on Discord to answer questions
-and provide assistance or guidance when you need it.
+and provide assistance or guidance.
 
 ## Assignments
 

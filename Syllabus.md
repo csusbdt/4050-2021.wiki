@@ -48,14 +48,14 @@ Software development is a creative process. Send progress reports to dturner@csu
 | Git                       | 12     | last progress report |
 | JSON                      | 12     | last progress report |
 | API                       | 12     | last progress report |
-| Progress Report 1         |  8     |   Feb 4    |
-| Progress Report 2         |  8     |   Feb 18   |
-| Progress Report 3         |  8     |   Mar 4    |
-| Progress Report 4         |  8     |   Mar 18   |
-| Progress Report 5         |  8     |   Apr 1    |
-| Progress Report 6         |  8     |   Apr 15   |
-| Progress Report 7         |  8     |   Apr 29   |
-| Progress Report 8         |  8     |   May 13   |
+| Progress Report 1         |  8     |   Sep 1    |
+| Progress Report 2         |  8     |   Sep 15   |
+| Progress Report 3         |  8     |   Sep 29  |
+| Progress Report 4         |  8     |   Oct 13  |
+| Progress Report 5         |  8     |   Oct 27   |
+| Progress Report 6         |  8     |   Nov 10   |
+| Progress Report 7         |  8     |   Nov 24   |
+| Progress Report 8         |  8     |   Dec 8   |
 
 ## Course Grade Calculation
 
